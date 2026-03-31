@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>uśmiech — Dentysta Kalisz i Turek</title>
+  <meta name="description" content="Bezstresowa stomatologia w Kaliszu i Turku. Przyjazny zespół, nowoczesne metody, piękny uśmiech. Umów wizytę!">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="logo">uśmiech</a>
+    <div class="nav-links">
+      <a href="#uslugi">Usługi</a>
+      <a href="#metamorfozy">Metamorfozy</a>
+      <a href="#zespol">Zespół</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+    <div class="nav-cta">
+      <a href="tel:+48123456789" class="nav-phone">
+        <span class="phone-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <span class="phone-text">+48 123 456 789</span>
+      </a>
+      <button class="btn-cta" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Umów wizytę</button>
+    </div>
+    <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Menu">
+      <svg id="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#uslugi" onclick="closeMenu()">Usługi</a>
+    <a href="#metamorfozy" onclick="closeMenu()">Metamorfozy</a>
+    <a href="#zespol" onclick="closeMenu()">Zespół</a>
+    <a href="#cennik" onclick="closeMenu()">Cennik</a>
+    <a href="#faq" onclick="closeMenu()">FAQ</a>
+    <a href="#kontakt" onclick="closeMenu()">Kontakt</a>
+    <div style="padding-top:12px">
+      <button class="btn-cta" style="width:100%" onclick="closeMenu();document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Umów wizytę</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="deco1"></div>
+  <div class="deco2"></div>
+  <div class="container">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Kalisz & Turek — zaufaj profesjonalistom
+      </div>
+      <h1>Zadbamy o Twój <span class="accent">prawdziwy uśmiech</span></h1>
+      <p class="hero-desc">Bezstresowa opieka dentystyczna w przyjaznej atmosferze. Nowoczesne metody, delikatne podejście i uśmiechnięty zespół — tak powinien wyglądać każdy gabinet.</p>
+      <div class="hero-buttons">
+        <button class="btn-cta btn-cta-lg" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">
+          Umów wizytę
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+        <button class="btn-outline" onclick="document.getElementById('metamorfozy').scrollIntoView({behavior:'smooth'})">Zobacz metamorfozy</button>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <img src="images/hero-dentist.jpg" alt="Uśmiechnięty pacjent podczas wizyty u dentysty" />
+      <div class="hero-ring"></div>
+      <div class="hero-dot1"></div>
+      <div class="hero-dot2"></div>
+      <div class="floating-badge">
+        <div class="num">12 000+</div>
+        <div class="label">zadowolonych pacjentów</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <div class="pattern"></div>
+  <div class="container">
+    <div class="stat">
+      <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <div class="value">12 000+</div>
+      <div class="label">Pacjentów</div>
+    </div>
+    <div class="stat">
+      <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <div class="value">15+</div>
+      <div class="label">Lat doświadczenia</div>
+    </div>
+    <div class="stat">
+      <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor"/></svg></div>
+      <div class="value">4.9</div>
+      <div class="label">Średnia ocen Google</div>
+    </div>
+    <div class="stat">
+      <div class="icon-box"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+      <div class="value">6</div>
+      <div class="label">Specjalistów</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="uslugi">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Oferta</span>
+      <h2 class="section-title">Nasze usługi</h2>
+      <p class="section-desc">Kompleksowa opieka dentystyczna — od profilaktyki po zaawansowaną implantologię.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="card-deco"></div><div class="icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></div><h3>Protetyka</h3><p>Odbudowujemy prawidłowe funkcje żucia i poprawiamy estetykę uśmiechu.</p></div>
+      <div class="service-card"><div class="card-deco"></div><div class="icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg></div><h3>Ortodoncja</h3><p>Korygujemy wady zgryzu na aparatach stałych i nakładkach — leczymy w każdym wieku.</p></div>
+      <div class="service-card"><div class="card-deco"></div><div class="icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></div><h3>Wybielanie</h3><p>Stosujemy nowoczesne, bezpieczne metody na uzyskanie pięknego białego uśmiechu.</p></div>
+      <div class="service-card"><div class="card-deco"></div><div class="icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Implanty</h3><p>Implanty są najbardziej trwałym i najskuteczniejszym sposobem uzupełnienia braków zębowych.</p></div>
+      <div class="service-card"><div class="card-deco"></div><div class="icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></div><h3>Profilaktyka</h3><p>Piękny i zdrowy uśmiech to efekt wspólnej pracy lekarza, pacjenta oraz higieny.</p></div>
+      <div class="service-card"><div class="card-deco"></div><div class="icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div><h3>Endodoncja</h3><p>Leczenie kanałowe jest szansą na uratowanie zębów i zachowanie ich w jamie ustnej.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFORMATIONS -->
+<section class="transformations" id="metamorfozy">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Efekty</span>
+      <h2 class="section-title">Metamorfozy uśmiechu</h2>
+      <p class="section-desc">Zobacz efekty naszej pracy — prawdziwe zmiany, prawdziwi pacjenci.</p>
+    </div>
+    <div class="transform-grid">
+      <div class="transform-card">
+        <div style="overflow:hidden"><img src="images/transform1.jpg" alt="Wybielanie zębów" loading="lazy" /></div>
+        <div class="card-body"><h3>Wybielanie zębów</h3><p>Profesjonalne wybielanie przywróciło naturalną biel uśmiechu.</p></div>
+      </div>
+      <div class="transform-card">
+        <div style="overflow:hidden"><img src="images/transform3.jpg" alt="Licówki porcelanowe" loading="lazy" /></div>
+        <div class="card-body"><h3>Licówki porcelanowe</h3><p>Odbudowa złamanego zęba licówkami — naturalny efekt w jeden dzień.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Przewaga</span>
+      <h2 class="section-title">Dlaczego my?</h2>
+      <p class="section-desc">Wiemy, że wizyta u dentysty może stresować. Dlatego robimy wszystko, by było inaczej.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="icon-box"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><h3>Przyjazny zespół</h3><p>Nasi lekarze traktują pacjentów jak rodzinę. Ciepła atmosfera i indywidualne podejście.</p></div>
+      <div class="why-card"><div class="icon-box"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Bezbolesne zabiegi</h3><p>Stosujemy nowoczesne znieczulenia i techniki minimalizujące dyskomfort.</p></div>
+      <div class="why-card"><div class="icon-box"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3>Nowoczesny sprzęt</h3><p>Pracujemy na najnowszym sprzęcie diagnostycznym i zabiegowym — precyzja i bezpieczeństwo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRST VISIT -->
+<section class="first-visit">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Jak to działa</span>
+      <h2 class="section-title">Pierwsza wizyta w 3 krokach</h2>
+      <p class="section-desc">Nie wiesz, czego się spodziewać? Spokojnie — to prostsze, niż myślisz.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="steps-line"></div>
+      <div class="step">
+        <div class="step-icon">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+          <span class="step-num">01</span>
+        </div>
+        <h3>Umów wizytę</h3>
+        <p>Zadzwoń, napisz lub kliknij przycisk — wybierz dogodny termin w kilka sekund.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+          <span class="step-num">02</span>
+        </div>
+        <h3>Bezpłatna konsultacja</h3>
+        <p>Na pierwszej wizycie poznasz lekarza, omówimy plan leczenia i rozwiejemy wątpliwości.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          <span class="step-num">03</span>
+        </div>
+        <h3>Piękny uśmiech</h3>
+        <p>Rozpoczynamy leczenie w komfortowych warunkach — krok po kroku do wymarzonego uśmiechu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="zespol">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Specjaliści</span>
+      <h2 class="section-title">Nasz zespół</h2>
+      <p class="section-desc">Poznaj ludzi, którzy zadbają o Twój uśmiech.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-member"><div class="img-wrap"><img src="images/team-doctor1.jpg" alt="dr Jan Kowalski" loading="lazy" /></div><h3>dr Jan Kowalski</h3><p class="role">Stomatologia ogólna</p></div>
+      <div class="team-member"><div class="img-wrap"><img src="images/team-doctor2.jpg" alt="dr Anna Nowak" loading="lazy" /></div><h3>dr Anna Nowak</h3><p class="role">Ortodoncja</p></div>
+      <div class="team-member"><div class="img-wrap"><img src="images/team-doctor3.jpg" alt="Katarzyna Wiśniewska" loading="lazy" /></div><h3>Katarzyna Wiśniewska</h3><p class="role">Higienistka</p></div>
+      <div class="team-member"><div class="img-wrap"><img src="images/team-doctor4.jpg" alt="dr Marek Zieliński" loading="lazy" /></div><h3>dr Marek Zieliński</h3><p class="role">Implantologia</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="pattern"></div>
+  <div class="container" style="position:relative">
+    <div class="section-header">
+      <span class="section-tag">Opinie</span>
+      <h2 class="section-title">Co mówią pacjenci</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <span class="quote-icon">"</span>
+        <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <p class="text">"Najlepszy dentysta w Kaliszu! Atmosfera super, zero stresu. Polecam każdemu, kto boi się dentysty."</p>
+        <div class="author"><div class="avatar">M</div><span class="name">Marta K.</span></div>
+      </div>
+      <div class="testimonial-card">
+        <span class="quote-icon">"</span>
+        <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <p class="text">"Profesjonalna obsługa od A do Z. Implanty wyglądają naturalnie, jestem bardzo zadowolony z efektu."</p>
+        <div class="author"><div class="avatar">T</div><span class="name">Tomasz W.</span></div>
+      </div>
+      <div class="testimonial-card">
+        <span class="quote-icon">"</span>
+        <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <p class="text">"Moje dzieci uwielbiają tu przychodzić! Lekarze są cierpliwi i mili. Gabinet czysty i nowoczesny."</p>
+        <div class="author"><div class="avatar">A</div><span class="name">Agnieszka L.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="cennik">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Cennik</span>
+      <h2 class="section-title">Przejrzyste ceny</h2>
+      <p class="section-desc">Bez ukrytych kosztów — wiesz, za co płacisz.</p>
+    </div>
+    <div class="accordion" id="pricing-accordion">
+      <div class="accordion-item"><button class="accordion-trigger" onclick="toggleAccordion(this)">Konsultacje <span class="chevron">▾</span></button><div class="accordion-content"><div class="inner"><div class="price-row"><span class="service-name">Konsultacja stomatologiczna</span><span class="price">100 zł</span></div><div class="price-row"><span class="service-name">Konsultacja ortodontyczna</span><span class="price">150 zł</span></div><div class="price-row"><span class="service-name">Pantomogram (RTG)</span><span class="price">80 zł</span></div></div></div></div>
+      <div class="accordion-item"><button class="accordion-trigger" onclick="toggleAccordion(this)">Profilaktyka <span class="chevron">▾</span></button><div class="accordion-content"><div class="inner"><div class="price-row"><span class="service-name">Scaling (usuwanie kamienia)</span><span class="price">200 zł</span></div><div class="price-row"><span class="service-name">Piaskowanie</span><span class="price">150 zł</span></div><div class="price-row"><span class="service-name">Fluoryzacja</span><span class="price">80 zł</span></div></div></div></div>
+      <div class="accordion-item"><button class="accordion-trigger" onclick="toggleAccordion(this)">Wybielanie <span class="chevron">▾</span></button><div class="accordion-content"><div class="inner"><div class="price-row"><span class="service-name">Wybielanie gabinetowe</span><span class="price">1 200 zł</span></div><div class="price-row"><span class="service-name">Wybielanie nakładkowe</span><span class="price">800 zł</span></div></div></div></div>
+      <div class="accordion-item"><button class="accordion-trigger" onclick="toggleAccordion(this)">Protetyka <span class="chevron">▾</span></button><div class="accordion-content"><div class="inner"><div class="price-row"><span class="service-name">Korona porcelanowa</span><span class="price">od 1 500 zł</span></div><div class="price-row"><span class="service-name">Licówka porcelanowa</span><span class="price">od 2 000 zł</span></div><div class="price-row"><span class="service-name">Most porcelanowy (za punkt)</span><span class="price">od 1 500 zł</span></div></div></div></div>
+      <div class="accordion-item"><button class="accordion-trigger" onclick="toggleAccordion(this)">Implantologia <span class="chevron">▾</span></button><div class="accordion-content"><div class="inner"><div class="price-row"><span class="service-name">Implant (z koroną)</span><span class="price">od 4 500 zł</span></div><div class="price-row"><span class="service-name">Augmentacja kości</span><span class="price">od 1 500 zł</span></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="pattern"></div>
+  <div class="glow"></div>
+  <div class="container" style="position:relative">
+    <h2>Twój piękny uśmiech <span class="accent">zaczyna się tutaj</span></h2>
+    <p>Nie odkładaj wizyty. Umów się już dziś i przekonaj się, że dentysta może być przyjemnością.</p>
+    <button class="btn-cta btn-cta-lg" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">
+      Umów wizytę
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        FAQ
+      </span>
+      <h2 class="section-title">Często zadawane pytania</h2>
+      <p class="section-desc">Znajdź odpowiedzi na najczęściej zadawane pytania o naszych usługach.</p>
+    </div>
+    <div id="faq-list">
+      <div class="faq-item"><button class="faq-trigger" onclick="toggleFaq(this)"><span style="display:flex;align-items:center;gap:16px"><span class="num">1</span> Czy wizyty są bezbolesne?</span><span class="chevron">▾</span></button><div class="faq-content"><div class="inner">Tak! Stosujemy nowoczesne metody znieczulenia, dzięki którym zabiegi są praktycznie bezbolesne. Dbamy o komfort każdego pacjenta.</div></div></div>
+      <div class="faq-item"><button class="faq-trigger" onclick="toggleFaq(this)"><span style="display:flex;align-items:center;gap:16px"><span class="num">2</span> Jak często powinienem chodzić do dentysty?</span><span class="chevron">▾</span></button><div class="faq-content"><div class="inner">Zalecamy wizyty kontrolne co 6 miesięcy. Regularna profilaktyka pozwala uniknąć poważniejszych problemów.</div></div></div>
+      <div class="faq-item"><button class="faq-trigger" onclick="toggleFaq(this)"><span style="display:flex;align-items:center;gap:16px"><span class="num">3</span> Czy przyjmujecie dzieci?</span><span class="chevron">▾</span></button><div class="faq-content"><div class="inner">Oczywiście! Nasz zespół ma doświadczenie w pracy z najmłodszymi pacjentami. Tworzymy przyjazną atmosferę, by dziecko czuło się bezpiecznie.</div></div></div>
+      <div class="faq-item"><button class="faq-trigger" onclick="toggleFaq(this)"><span style="display:flex;align-items:center;gap:16px"><span class="num">4</span> Czy mogę rozłożyć płatność na raty?</span><span class="chevron">▾</span></button><div class="faq-content"><div class="inner">Tak, oferujemy możliwość rozłożenia kosztów leczenia na wygodne raty. Szczegóły ustalamy indywidualnie.</div></div></div>
+      <div class="faq-item"><button class="faq-trigger" onclick="toggleFaq(this)"><span style="display:flex;align-items:center;gap:16px"><span class="num">5</span> Jak umówić wizytę?</span><span class="chevron">▾</span></button><div class="faq-content"><div class="inner">Można zadzwonić pod nasz numer, napisz wiadomość przez formularz na stronie lub skorzystać z przycisku 'Umów wizytę'.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="kontakt">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Kontakt</span>
+      <h2 class="section-title">Skontaktuj się z nami</h2>
+      <p class="section-desc">Masz pytania? Napisz lub zadzwoń — odpowiemy jak najszybciej.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="form-wrap">
+        <div class="form-inner">
+          <div id="contact-form">
+            <h3>Napisz do nas</h3>
+            <p class="form-desc">Wypełnij formularz, a my skontaktujemy się z Tobą.</p>
+            <form onsubmit="event.preventDefault();document.getElementById('contact-form').innerHTML='<div class=success-state><div class=check>✅</div><h3>Dziękujemy!</h3><p>Odezwiemy się wkrótce.</p></div>'">
+              <div class="input-group"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><input placeholder="Imię i nazwisko" required /></div>
+              <div class="input-group"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><input type="tel" placeholder="Numer telefonu" required /></div>
+              <div class="input-group"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><input type="email" placeholder="Adres e-mail" /></div>
+              <div class="input-group textarea"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><textarea placeholder="Twoja wiadomość..." rows="5"></textarea></div>
+              <button type="submit" class="btn-submit">
+                Wyślij wiadomość
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="contact-info">
+          <div class="info-item"><div class="info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><span class="info-label">Adres</span><p class="info-text">ul. Uśmiechnięta 12, 62-800 Kalisz</p></div></div>
+          <div class="info-item"><div class="info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><span class="info-label">Telefon</span><p class="info-text">+48 123 456 789</p></div></div>
+          <div class="info-item"><div class="info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><div><span class="info-label">E-mail</span><p class="info-text">kontakt@usmiech.pl</p></div></div>
+          <div class="info-item"><div class="info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><span class="info-label">Godziny</span><p class="info-text">Pon–Pt: 8:00–18:00 | Sob: 9:00–14:00</p></div></div>
+        </div>
+        <div class="map-wrap" style="margin-top:32px">
+          <iframe title="Lokalizacja gabinetu" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d39483.0!2d18.08!3d51.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ac6c5f0c3e5d1%3A0x400e5d0b3e4c610!2sKalisz!5e0!3m2!1spl!2spl!4v1" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <img src="images/dental-clinic-bg.jpg" alt="" class="bg-img" loading="lazy" />
+  <div class="overlay"></div>
+  <div class="pattern"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>uśmiech</h3>
+        <p>Bezstresowa stomatologia w Kaliszu i Turku. Zadbamy o Twój uśmiech z troską i profesjonalizmem.</p>
+      </div>
+      <div>
+        <h4>Nawigacja</h4>
+        <div class="footer-links">
+          <a href="#uslugi">Usługi</a>
+          <a href="#metamorfozy">Metamorfozy</a>
+          <a href="#zespol">Zespół</a>
+          <a href="#cennik">Cennik</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <div class="footer-contact">
+          <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +48 123 456 789</div>
+          <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> kontakt@usmiech.pl</div>
+          <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kalisz & Turek</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 uśmiech. Wszelkie prawa zastrzeżone.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
